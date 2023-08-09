@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:toomflix_flutter/screens/home_screen.dart';
+import 'dart:async';
 
 void main() {
   runApp(const MyApp());
@@ -11,7 +13,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: Container(),
+      home: HomeScreen(),
     );
   }
 }
